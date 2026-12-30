@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.quillreel/quillreel",
+  "title": "QuillReel Viral Video Script & Hook Extractor",
+  "description": "Extract viral video scripts, 0-5s hooks, WPM pace & watchlist feeds from TikTok, Reels & YouTube.",
+  "websiteUrl": "https://quillreel.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quillreel.com/api/mcp"
+    }
+  ]
+}
